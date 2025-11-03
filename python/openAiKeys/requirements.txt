@@ -1,0 +1,13 @@
+# Libraries required for the project
+# Install with: pip3 install -r requirements.txt
+
+
+python-dotenv
+openai
+fastapi
+pydantic
+langchain-community
+langchain-openai
+faiss-cpu
+tiktoken
+fastapi

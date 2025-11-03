@@ -1,0 +1,52 @@
+prompt,response
+How can I reset my password?,Go to Settings > Account > Reset Password.
+Does the app work offline?,Yes, most features work offline except real-time sync and chat.
+How do I contact support?,Email support@example.com or use the in-app Contact Support form.
+Can I use the app on multiple devices?,Yes, log in with the same account on each device.
+Is my data synced automatically?,Yes, data syncs in real-time when connected to the internet.
+Can I export my data?,Yes, go to Settings > Export to download your data in CSV format.
+What is the premium plan?,The premium plan includes unlimited access, priority support, and cloud sync.
+How do I upgrade to premium?,Tap on Upgrade in the Settings tab and follow the payment process.
+Can I cancel my subscription?,Yes, you can cancel anytime from your Apple ID Subscriptions settings.
+Is there a free trial?,Yes, we offer a 7-day free trial with all premium features.
+What happens after the trial ends?,You’ll revert to the free plan unless you upgrade manually.
+Do I need an account to use the app?,Basic features are available without an account, but login is required for sync.
+How can I delete my account?,Go to Settings > Account > Delete Account. All data will be permanently removed.
+Can I recover deleted data?,No, deleted data is permanently removed from our servers.
+Does the app have a dark mode?,Yes, dark mode follows your system theme by default.
+Can I use the app in other languages?,We currently support English, Spanish, French, and German.
+Is the app available on Android?,Yes, the Android version is available on Google Play Store.
+How do I enable notifications?,Go to Settings > Notifications and toggle on the alerts you want.
+Can I change the font size?,Yes, adjust font size in Settings > Accessibility.
+Does the app support voice input?,Yes, tap the microphone icon in the input field to use voice dictation.
+Is my data encrypted?,Yes, we use end-to-end encryption for all stored data.
+How can I update the app?,Updates are available via the App Store under your profile > Purchased apps.
+Can I share content with friends?,Yes, tap the Share button on any item to send via message or email.
+How do I bookmark a page?,Tap the bookmark icon at the top of the page.
+Where can I view my bookmarks?,All bookmarks are saved under the Bookmarks tab in the app.
+Can I customize themes?,Premium users can choose from multiple color themes under Settings > Appearance.
+What devices are supported?,The app supports iPhone, iPad, and Apple Silicon Macs.
+Is there a web version of the app?,Yes, visit https://app.example.com to use the web version.
+Can I sync with Google Drive?,Google Drive sync is supported in the Premium plan.
+Can I schedule reminders?,Yes, use the built-in reminder feature in the Tools tab.
+Do you collect personal data?,We only collect minimal usage data. Refer to our Privacy Policy for full details.
+How do I report a bug?,Use the “Report a Bug” option in Settings > Help & Feedback.
+Does the app support widgets?,Yes, we offer widgets for quick access and summaries.
+Is there a desktop version?,The macOS version is available on the Mac App Store.
+Can I backup data manually?,Yes, you can export and back up manually via Settings > Export.
+Do you have keyboard shortcuts?,Yes, on iPad and Mac, hold Command to view available shortcuts.
+Can I use Apple Pencil?,Yes, Apple Pencil works in all drawing or annotation areas of the app.
+Does the app track location?,Only if you enable location features like weather or reminders.
+Is there a night reading mode?,Yes, enable night mode in the Reading Preferences under Settings.
+How do I clear cache?,Go to Settings > Storage > Clear Cache.
+Is there a way to reset settings?,Yes, tap Reset to Defaults under Settings > General.
+Can I invite team members?,Yes, team sharing is available in the Pro and Business plans.
+Does the app support markdown?,Yes, we fully support Markdown for formatting notes and documents.
+How do I log out?,Go to Settings > Account > Log Out.
+Can I use Touch ID or Face ID?,Yes, enable biometric authentication under Settings > Security.
+What file formats are supported?,We support PDF, DOCX, TXT, and Markdown.
+How do I create a backup?,Use Settings > Export to create a ZIP backup of your data.
+Can I import from other apps?,Yes, import options are available in Settings > Import.
+How long is my data stored?,Your data is stored as long as your account is active.
+Can I restore purchases?,Yes, tap Restore Purchases under Settings if you're on a new device.
+What are the system requirements?,iOS 13.0+ or iPadOS 13.0+, with at least 200MB free storage.
